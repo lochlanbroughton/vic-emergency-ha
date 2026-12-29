@@ -1,0 +1,109 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Watch a place",
+        "description": "This is unofficial and can be late, wrong or unavailable. Keep the VicEmergency app on your phone, and call 000 if life is at risk.",
+        "data": {
+          "name": "Name",
+          "location": "Place, and how far around it to look"
+        },
+        "data_description": {
+          "location": "Drag the pin and the edge of the circle. The place stays in Home Assistant: VicEmergency isn't sent it."
+        }
+      },
+      "reconfigure": {
+        "title": "Change the place",
+        "data": {
+          "location": "Place, and how far around it to look"
+        },
+        "data_description": {
+          "location": "Drag the pin and the edge of the circle. The place stays in Home Assistant: VicEmergency isn't sent it."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "VicEmergency couldn't be read. Try again in a minute.",
+      "not_in_victoria": "That place isn't in one of Victoria's fire districts.",
+      "radius": "Choose a distance between 1 and 200 km."
+    },
+    "abort": {
+      "reconfigure_successful": "The place was changed."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "feed_problem": {
+        "name": "Feed"
+      },
+      "fire_ban_today": {
+        "name": "Total fire ban today"
+      },
+      "fire_ban_tomorrow": {
+        "name": "Total fire ban tomorrow"
+      },
+      "weather_warning": {
+        "name": "Weather warning"
+      }
+    },
+    "sensor": {
+      "warning": {
+        "name": "Warning",
+        "state": {
+          "no_warning": "No warning listed",
+          "community_information": "Community information",
+          "advice": "Advice",
+          "watch_and_act": "Watch and act",
+          "unrecognised": "Unrecognised level",
+          "emergency_warning": "Emergency warning",
+          "evacuation": "Evacuate"
+        }
+      },
+      "warning_nearby": {
+        "name": "Warning nearby",
+        "state": {
+          "no_warning": "No warning listed",
+          "community_information": "Community information",
+          "advice": "Advice",
+          "watch_and_act": "Watch and act",
+          "unrecognised": "Unrecognised level",
+          "emergency_warning": "Emergency warning",
+          "evacuation": "Evacuate"
+        }
+      },
+      "fires_nearby": {
+        "name": "Fires nearby",
+        "unit_of_measurement": "reports"
+      },
+      "nearest_fire": {
+        "name": "Nearest fire"
+      },
+      "fire_danger_today": {
+        "name": "Fire danger today",
+        "state": {
+          "no_rating": "No rating",
+          "moderate": "Moderate",
+          "high": "High",
+          "extreme": "Extreme",
+          "catastrophic": "Catastrophic"
+        }
+      },
+      "fire_danger_tomorrow": {
+        "name": "Fire danger tomorrow",
+        "state": {
+          "no_rating": "No rating",
+          "moderate": "Moderate",
+          "high": "High",
+          "extreme": "Extreme",
+          "catastrophic": "Catastrophic"
+        }
+      },
+      "heat_health_alert": {
+        "name": "Heat health alert"
+      },
+      "thunderstorm_asthma": {
+        "name": "Thunderstorm asthma risk"
+      }
+    }
+  }
+}

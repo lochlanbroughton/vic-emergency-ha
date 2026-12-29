@@ -1,0 +1,4 @@
+pytest-homeassistant-custom-component
+# The test tools ask for any version of this, but Home Assistant only works with its own.
+habluetooth<8
+ruff

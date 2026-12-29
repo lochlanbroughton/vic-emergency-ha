@@ -1,0 +1,19 @@
+{
+  "entity": {
+    "binary_sensor": {
+      "fire_ban_today": { "default": "mdi:fire", "state": { "on": "mdi:fire-off" } },
+      "fire_ban_tomorrow": { "default": "mdi:fire", "state": { "on": "mdi:fire-off" } },
+      "weather_warning": { "default": "mdi:weather-partly-cloudy", "state": { "on": "mdi:weather-lightning-rainy" } }
+    },
+    "sensor": {
+      "fire_danger_today": { "default": "mdi:gauge" },
+      "fire_danger_tomorrow": { "default": "mdi:gauge" },
+      "fires_nearby": { "default": "mdi:fire-truck" },
+      "heat_health_alert": { "default": "mdi:thermometer-alert" },
+      "nearest_fire": { "default": "mdi:map-marker-distance" },
+      "thunderstorm_asthma": { "default": "mdi:lungs" },
+      "warning": { "default": "mdi:alert", "state": { "no_warning": "mdi:alert-outline" } },
+      "warning_nearby": { "default": "mdi:map-marker-alert", "state": { "no_warning": "mdi:map-marker-alert-outline" } }
+    }
+  }
+}
